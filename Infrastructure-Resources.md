@@ -19,6 +19,16 @@
 * https://stackoverflow.com/questions/50432556/cannot-use-jsx-unless-the-jsx-flag-is-provided?rq=1
 * https://nextjs.org/docs#manual-setup
 
+**Sass Modules**
+* https://sass-lang.com/guide
+
+**Typescript Resources**
+* https://www.youtube.com/watch?v=ckH6RHjy-5U
+* https://basarat.gitbook.io/typescript/tsx/react
+* https://www.typescriptlang.org/tsconfig#baseUrl
+
+
+
 **Other inspired apps to look at**
 
 
