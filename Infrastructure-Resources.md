@@ -10,6 +10,10 @@
 **React resources**
 * https://scrimba.com/topic/free (I think Christina used this site) 
 * https://react-bootstrap.github.io/getting-started/introduction/
+* https://www.typescriptlang.org/docs/handbook/interfaces.html
+* https://issabmsangare.medium.com/nodes-vs-elements-in-the-dom-1865885d0b9b (using types vs. interfaces)
+
+
 
 **SQL alchemy info**
 * https://www.fullstackpython.com/sqlalchemy.html 
